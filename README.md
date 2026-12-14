@@ -29,6 +29,7 @@ Curated list of free Solana DeFi tools, bots, signal scanners, and resources.
 - [Sentinel Signals Scanner](https://darksanctum.github.io/sentinel-signals/scanner.html) - Free token scoring
 - [RugCheck](https://rugcheck.xyz) - Token safety analysis
 - [Solscan Token Analytics](https://solscan.io) - Holder distribution
+- [AutoCat](https://autocatsol.com/) - Free Solana token scanner: mint and freeze authority, liquidity and holder concentration for any contract address, no wallet connect.
 
 ## Development Tools
 

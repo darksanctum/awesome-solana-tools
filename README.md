@@ -17,6 +17,10 @@ Curated list of free Solana DeFi tools, bots, signal scanners, and resources.
 - [Raydium](https://raydium.io) - AMM and liquidity pools
 - [Orca](https://orca.so) - Concentrated liquidity AMM
 
+## Lending and Staking
+
+- [Bitpont Earn](https://www.bitpont.com/earn/solana/) - Compare Solana lending markets and staking options by asset
+
 ## Block Explorers
 
 - [Solscan](https://solscan.io) - Solana block explorer
